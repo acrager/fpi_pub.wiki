@@ -1,3 +1,5 @@
-# Python Starter Guide for Plasma Physics
+# Installing Python via Anaconda
+# Installing CDF library
+# Installing SpacePy
 
 Coming soon!
